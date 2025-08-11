@@ -1,0 +1,180 @@
+/* Section 1 */
+body {
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-left: 0px;
+}
+.section1 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.navigator {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding-inline-start: 10px;
+  display: flex;
+}
+li {
+  padding-right: 1rem;
+}
+.subscribe-btn {
+  border: 1px solid white;
+  margin-right: 1rem;
+  padding-right: 0px;
+  border-radius: 5px;
+  padding: 3px 10px;
+  font-size: small;
+}
+.ghost-body {
+  text-align: center;
+  background-color: black;
+  color: darkgray;
+  padding: 50px;
+}
+.ghost-body img {
+  width: 200px;
+}
+.ghost-body p {
+  font-size: x-large;
+  margin-block-start: 0px;
+}
+
+/* Section 2 */
+.section2 {
+  display: flex;
+  justify-content: center;
+  padding: 3rem;
+}
+.card1 {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.card1-img {
+  width: 500px;
+  height: 303px;
+}
+.card1-body {
+  max-width: 290px;
+}
+.card1-body h4 {
+  margin-block-end: 8px;
+  color: blue;
+}
+.card1-body h2 {
+  margin-block-start: 0px;
+}
+.card1-body .body-text {
+  color: darkgray;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.card1-caption {
+  display: flex;
+  gap: 1rem;
+}
+
+.card1-caption img {
+  width: 50px;
+  height: 50px;
+}
+.card1-caption p {
+  margin-block-start: 0px;
+  margin-block-end: 0px;
+}
+.card1-body .p1 {
+  color: darkgray;
+}
+
+/* Section 3 */
+.section3 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 3rem;
+}
+.card2 {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 350px;
+}
+.card2-img {
+  width: 350px;
+  border-radius: 10px;
+}
+.card2-body h4 {
+  color: blue;
+  margin-block-end: 8px;
+}
+.card2-body h2 {
+  margin-block-start: 0px;
+}
+.card2-body .body-text {
+  color: darkgray;
+}
+.card2-caption {
+  display: flex;
+  gap: 1rem;
+}
+.card2-caption img {
+  height: 50px;
+  width: 50px;
+}
+.card2-caption p {
+  margin-block-start: 0px;
+  margin-block-end: 0px;
+}
+.card2-body .p1 {
+  color: darkgray;
+}
+
+/* Section 4 */
+.section4 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 3rem;
+}
+.card3 {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 500px;
+}
+.card3-img {
+  width: 500px;
+  border-radius: 10px;
+}
+.card3-body h4 {
+  color: blue;
+  margin-block-end: 8px;
+}
+.card3-body h2 {
+  margin-block-start: 0px;
+}
+.card3-body .body-text {
+  color: darkgray;
+}
+.card3-caption {
+  display: flex;
+  gap: 1rem;
+}
+.card3-caption img {
+  height: 50px;
+  width: 50px;
+}
+.card3-caption-text {
+  padding-top: 8px;
+}
+.card3-caption p {
+  margin-block-start: 0px;
+  margin-block-end: 0px;
+}
+.card3-body .p1 {
+  color: darkgray;
+}
